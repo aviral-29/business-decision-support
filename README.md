@@ -1,5 +1,7 @@
 # BizPulse business decision support prototype
 
+TEAM MEMBERS - KASHISH, NANDINI MAHESHWARI, SHRIJAY BHATT, AVIRAL NEGI
+
 This first working slice accepts a manager's CSV, calculates sales performance on the backend, and shows the results in a React dashboard. It starts with the provided sample Superstore file.
 
 ## Run locally
